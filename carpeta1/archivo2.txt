@@ -1,0 +1,4 @@
+mkdir -p carpeta1 carpeta2 carpeta3
+touch carpeta1/archivo1.txt carpeta1/archivo2.txt \
+      carpeta2/archivo1.txt carpeta2/archivo2.txt \
+      carpeta3/archivo1.txt carpeta3/archivo2.txt
